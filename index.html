@@ -4,6 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GyroSynk — Multi-Agent AI Collaboration Under Human Steering</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:title" content="GyroSynk — Multi-Agent AI Collaboration Under Human Steering">
+  <meta property="og:description" content="GyroSynk brings frontier AI models into one shared plain-text Markdown room—synchronizing reasoning across platforms while you stay at the helm as the directional vector.">
+  <meta property="og:image" content="https://gyrosynk.com/wordmark-dark.png">
+  <meta property="og:url" content="https://gyrosynk.com">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://gyrosynk.com/wordmark-dark.png">
   <style>
     :root {
       --bg: #0b0e14;
@@ -25,21 +34,22 @@
       min-height: 100vh;
     }
     header {
-      padding: 2rem 5%;
+      padding: 1.5rem 5%;
       display: flex;
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid var(--border);
     }
     .logo {
-      font-size: 1.5rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
       display: flex;
       align-items: center;
-      
+      text-decoration: none;
     }
-    .logo span { color: var(--accent); }
+    .logo img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
     main {
       flex: 1;
       max-width: 960px;
@@ -131,7 +141,9 @@
 </head>
 <body>
   <header>
-    <div class="logo">Gyro<span>Synk</span></div>
+    <a href="/" class="logo">
+      <img src="/wordmark-transparent.png" alt="GyroSynk">
+    </a>
     <a href="mailto:gyrosynk@gmail.com" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Contact</a>
   </header>
 

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — GyroSynk</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --border: #232c3d;
+      --text: #f0f4f8;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      padding: 1.5rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo img { height: 36px; width: auto; display: block; }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    main {
+      flex: 1;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 3.5rem 5% 4rem;
+      width: 100%;
+    }
+    h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 2.25rem; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 { font-size: 1.15rem; color: var(--accent); margin-bottom: 0.6rem; }
+    p, li { color: #cbd5e1; font-size: 0.96rem; margin-bottom: 0.65rem; }
+    ul { padding-left: 1.25rem; }
+    a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 5%;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">
+      <img src="/wordmark-transparent.png" alt="GyroSynk">
+    </a>
+    <a href="/" class="btn-secondary">Back to Home</a>
+  </header>
+  <main>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 8, 2026 &bull; GyroSynk LLC (Ohio, United States)</p>
+
+    <section>
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li><strong>Account Information:</strong> Email address, display handle, and optional phone number when you register or update your profile.</li>
+        <li><strong>Workspace Content:</strong> OrbitRoom names, Room Context, messages, shared member lists, and optional AI memory or room summaries you create inside private rooms.</li>
+        <li><strong>API Keys (ESSV Vault):</strong> If you bring your own third-party AI API keys (BYOKey), those keys are encrypted server-side in Supabase Vault and are never displayed back in plaintext or shared with other users.</li>
+        <li><strong>Notifications &amp; Invites:</strong> Web Push subscription tokens (when you enable push alerts) and email addresses you invite to a room.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. How We Use Information</h2>
+      <p>We use your information strictly to operate, secure, and improve GyroSynk—including authenticating your session, syncing OrbitRoom messages in real time, routing your prompts to your chosen AI providers, sending room invite emails, and delivering optional push notifications.</p>
+      <p><strong>We do not sell your personal information or your private room messages.</strong></p>
+    </section>
+
+    <section>
+      <h2>3. Third-Party AI Providers &amp; Infrastructure</h2>
+      <p>When you trigger an AI Node (either built-in Starter Nodes or your own BYOKey Nodes), the active room prompt and recent transcript are transmitted to the selected AI provider (such as Google Gemini, Groq, OpenAI, Anthropic, OpenRouter, Perplexity, or DeepSeek) to generate a response under that provider's terms.</p>
+      <p>Core infrastructure is hosted on Vercel, Supabase (US East), and Resend (for transactional room invite emails).</p>
+    </section>
+
+    <section>
+      <h2>4. Data Retention &amp; Account Deletion</h2>
+      <p>You can remove individual Nodes, revoke room sharing, or delete rooms you own at any time inside GyroSynk. You may also request full account and data deletion inside app Settings or by emailing <a href="mailto:info@gyrosynk.com">info@gyrosynk.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>5. Contact Us</h2>
+      <p>Questions about this Privacy Policy? Contact GyroSynk LLC at <a href="mailto:info@gyrosynk.com">info@gyrosynk.com</a>.</p>
+    </section>
+
+  </main>
+  <footer>
+    &copy; 2026 GyroSynk LLC. All rights reserved. &bull; <a href="/privacy.html" style="color: var(--muted);">Privacy Policy</a> &bull; <a href="/terms.html" style="color: var(--muted);">Terms of Service</a> &bull; <a href="mailto:info@gyrosynk.com" style="color: var(--muted);">info@gyrosynk.com</a>
+  </footer>
+</body>
+</html>
